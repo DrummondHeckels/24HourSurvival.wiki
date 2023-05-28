@@ -30,7 +30,7 @@
 ***
 
 ## Monster Name
-centipede (Mutated)
+Centipede (Mutated)
 
 ### Description
 Armoured shell, very large, rapid snaking movements 
